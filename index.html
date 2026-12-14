@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineScope - Movie Discovery</title>
+
+    <link rel="stylesheet" href="/src/css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">Cine<span>Scope</span></div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#trending">Trending</a>
+            <a href="#popular">Popular</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="subtitle">WELCOME TO CINESCOPE</p>
+
+            <h1>Discover Movies,<br>Explore Stories.</h1>
+
+            <p>
+                Temukan berbagai film menarik dari seluruh dunia.
+                Cari film favoritmu dan kenali cerita di baliknya.
+            </p>
+
+            <a href="#popular" class="hero-button">Explore Movies</a>
+        </div>
+    </section>
+
+    <!-- SEARCH -->
+    <section class="search-section">
+        <h2>Find Your Favorite Movie</h2>
+
+        <form id="searchForm">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Cari judul film..."
+                autocomplete="off"
+            >
+
+            <button type="submit">Search</button>
+        </form>
+    </section>
+
+    <!-- SEARCH RESULTS -->
+    <section class="movie-section" id="searchSection" hidden>
+        <h2>Search Results</h2>
+        <div class="movie-grid" id="searchMovies"></div>
+    </section>
+
+    <!-- TRENDING -->
+    <section class="movie-section" id="trending">
+        <h2>Trending Movies</h2>
+        <div class="movie-grid" id="trendingMovies"></div>
+    </section>
+
+    <!-- POPULAR -->
+    <section class="movie-section" id="popular">
+        <h2>Popular Movies</h2>
+        <div class="movie-grid" id="popularMovies"></div>
+    </section>
+
+    <!-- MOVIE DETAIL MODAL -->
+    <div class="modal" id="movieModal">
+        <div class="modal-content">
+            <button class="close-button" id="closeModal">&times;</button>
+            <div id="movieDetail"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>CineScope</h3>
+        <p>Discover Movies, Explore Stories.</p>
+        <p>
+            This product uses the TMDB API but is not endorsed
+            or certified by TMDB.
+        </p>
+        <p>&copy; 2026 CineScope. All rights reserved.</p>
+    </footer>
+
+    <script type="module" src="/src/js/main.js"></script>
+
+</body>
+</html>
